@@ -1,0 +1,20 @@
+{
+  "name": "MCP_Server",
+  "package": "ableton-mcp",
+  "version": "1.0.0",
+  "title": "مكتبة MCP_Server للغة APL",
+  "description": "مكتبة MCP_Server للغة APL. كلمات عربية للغة APL تلف حزمة MCP_Server.",
+  "entry": "MCP_Server_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "ableton-mcp"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "MCP_Server"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-MCP_Server"
+}
