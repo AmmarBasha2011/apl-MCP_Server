@@ -1,3 +1,5 @@
+Last updated: 2026-12-19
+
 # مكتبة MCP_Server للغة APL
 
 مكتبة MCP_Server للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `MCP_Server`.
